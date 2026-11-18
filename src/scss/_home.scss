@@ -1,0 +1,57 @@
+@use "./common";
+
+.home {
+  .container {
+    display: flex;
+    flex-direction: var(--home-direction);
+    justify-content: var(--home-justify-content);
+    align-items: center;
+    gap: var(--home-gap);
+    min-height: var(--home-min-height);
+    padding-block: 2rem;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    align-items: var(--home-align-items);
+    max-width: 34rem;
+    text-align: var(--home-text-align);
+  }
+
+  .name {
+    padding: 0.125rem 0.625rem;
+    border-radius: 6px;
+    background-color: var(--second-color);
+    color: var(--white-color);
+    @include common.fontStyle(0.9375rem, 500, 1.6);
+  }
+
+  h1 {
+    margin-block: 1rem;
+    @include common.fontStyle(var(--home-font-size), 700, 1.3);
+    text-wrap: balance;
+  }
+
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: var(--home-align-items);
+    gap: 1rem;
+    margin-block: 2rem 2.5rem;
+  }
+
+  .image {
+    flex: none;
+    width: var(--home-image-width);
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 56% 44% 48% 52% / 48% 56% 44% 52%;
+    }
+  }
+}
