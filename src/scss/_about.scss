@@ -1,0 +1,59 @@
+@use "./common";
+
+.about {
+  .content {
+    display: grid;
+    grid-template-columns: var(--two-columns);
+    gap: var(--content-gap);
+  }
+
+  h3 {
+    margin-bottom: 1.25rem;
+    @include common.fontStyle(1.25rem, 700, 1.5);
+    text-align: center;
+  }
+
+  .card {
+    min-height: 15rem;
+    padding: 2rem;
+    border-radius: 16px;
+    background-color: var(--white-color);
+    box-shadow: 0 6px 18px rgba(43, 26, 38, 0.12);
+  }
+
+  .education {
+    padding-block: 2rem;
+
+    ul {
+      display: grid;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0 1rem;
+      padding-left: 1.75rem;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0.5rem;
+        left: 0;
+        width: 0.75rem;
+        height: 0.75rem;
+        border-radius: 50%;
+        background-color: var(--primary-color);
+      }
+    }
+
+    strong {
+      color: var(--header-color);
+    }
+  }
+}
