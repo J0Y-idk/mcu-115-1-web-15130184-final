@@ -1,0 +1,60 @@
+@use "./common";
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid transparent;
+  background-color: var(--background-color);
+  transition: border-color 0.2s;
+
+  // 離開首頁後顯示分隔線
+  &.scrolled {
+    border-bottom-color: var(--border-color);
+  }
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: var(--header-height);
+  }
+
+  .brand {
+    font-family: "Outfit", sans-serif;
+    @include common.fontStyle(1.625rem, 600, 1.2);
+    color: var(--second-color);
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    gap: var(--menu-gap);
+
+    a {
+      position: relative;
+      padding-block: 0.5rem;
+      font-weight: 500;
+      color: var(--header-color);
+
+      &:hover,
+      &.active {
+        color: var(--primary-color);
+      }
+
+      &.active::after {
+        content: "";
+        position: absolute;
+        left: calc(50% - 3px);
+        bottom: 0;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: var(--primary-color);
+      }
+    }
+  }
+}
