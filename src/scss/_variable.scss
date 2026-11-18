@@ -1,0 +1,21 @@
+@use "./common";
+
+:root {
+  --header-height: 4.5rem;
+  --container-space: 2rem;
+  --page-space: 6rem;
+  --title-space: 4rem;
+  --title-font-size: 2rem;
+  --menu-gap: 2.5rem;
+  --content-gap: 4rem;
+  --two-columns: repeat(2, minmax(0, 1fr));
+  --form-columns: repeat(2, minmax(0, 1fr));
+  --home-min-height: calc(100vh - var(--header-height));
+  --home-direction: row;
+  --home-justify-content: space-between;
+  --home-align-items: flex-start;
+  --home-text-align: left;
+  --home-gap: 4rem;
+  --home-font-size: 3.25rem;
+  --home-image-width: 25rem;
+}
