@@ -1,0 +1,53 @@
+@use "./common";
+
+.works {
+  .content {
+    display: grid;
+    grid-template-columns: var(--two-columns);
+    gap: 1.5rem;
+  }
+
+  .work {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 1.25rem;
+    padding: 1.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background-color: var(--white-color);
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s;
+
+    &:hover {
+      border-color: var(--primary-color);
+      box-shadow: 0 6px 18px rgba(43, 26, 38, 0.14);
+
+      i {
+        background-color: var(--primary-color);
+        color: var(--white-color);
+      }
+    }
+
+    i {
+      grid-row: span 2;
+      display: grid;
+      place-items: center;
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 12px;
+      background-color: var(--primary-light-color);
+      color: var(--primary-dark-color);
+      font-size: 1.375rem;
+      transition:
+        background-color 0.2s,
+        color 0.2s;
+    }
+
+    h3 {
+      margin-bottom: 0.25rem;
+      @include common.fontStyle(1.25rem, 700, 1.5);
+    }
+  }
+}
