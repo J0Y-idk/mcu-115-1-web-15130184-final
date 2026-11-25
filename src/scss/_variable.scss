@@ -18,4 +18,16 @@
   --home-gap: 4rem;
   --home-font-size: 3.25rem;
   --home-image-width: 25rem;
+
+  // 平板
+  @include common.tablet {
+    --page-space: 4.5rem;
+    --title-space: 3rem;
+    --menu-gap: 1.5rem;
+    --content-gap: 2rem;
+    --home-min-height: 38rem;
+    --home-gap: 2rem;
+    --home-font-size: 2.5rem;
+    --home-image-width: 18rem;
+  }
 }
