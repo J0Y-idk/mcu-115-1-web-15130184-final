@@ -30,4 +30,22 @@
     --home-font-size: 2.5rem;
     --home-image-width: 18rem;
   }
+
+  // 手機
+  @include common.phone {
+    --header-height: 4rem;
+    --container-space: 1.25rem;
+    --page-space: 3.5rem;
+    --title-space: 2rem;
+    --title-font-size: 1.75rem;
+    --two-columns: minmax(0, 1fr);
+    --form-columns: minmax(0, 1fr);
+    --home-min-height: calc(100vh - var(--header-height));
+    --home-direction: column-reverse;
+    --home-justify-content: center;
+    --home-align-items: center;
+    --home-text-align: center;
+    --home-font-size: 2rem;
+    --home-image-width: 13.75rem;
+  }
 }
