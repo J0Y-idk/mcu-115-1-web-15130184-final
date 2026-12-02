@@ -8,14 +8,13 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--header-height);
 }
 
 body {
   margin: 0;
   background-color: var(--background-color);
   color: var(--text-color);
-  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
   @include common.fontStyle(1rem, 400, 1.75);
   overflow-wrap: anywhere;
 }
@@ -38,14 +37,15 @@ a {
   text-decoration: none;
 }
 
-:focus-visible {
-  outline: 3px solid var(--second-color);
-  outline-offset: 3px;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: var(--container-space);
+  padding-right: var(--container-space);
 }
 
-.container {
-  width: min(100% - var(--container-space) * 2, 1120px);
-  margin: 0 auto;
+section {
+  scroll-margin-top: var(--header-height);
 }
 
 .page {
@@ -70,13 +70,8 @@ a {
   padding: 0.625rem 1.25rem;
   border: none;
   border-radius: 10px;
-  font-family: inherit;
   @include common.fontStyle(1rem, 500, 1.5);
-  white-space: nowrap;
   cursor: pointer;
-  transition:
-    background-color 0.2s,
-    color 0.2s;
 
   &.button-primary {
     background-color: var(--primary-color);
@@ -114,9 +109,6 @@ a {
   box-shadow: 0 2px 6px rgba(43, 26, 38, 0.25);
   color: var(--header-color);
   font-size: 1.125rem;
-  transition:
-    background-color 0.2s,
-    color 0.2s;
 
   &:hover {
     background-color: var(--primary-color);
@@ -127,11 +119,5 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
   }
 }

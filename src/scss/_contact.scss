@@ -1,6 +1,8 @@
 @use "./common";
 
 .contact {
+  min-height: 80vh;
+
   .content {
     display: grid;
     grid-template-columns: var(--two-columns);
@@ -34,7 +36,7 @@
     }
   }
 
-  form {
+  .form-body {
     display: grid;
     grid-template-columns: var(--form-columns);
     gap: 0.75rem;
@@ -58,15 +60,11 @@
     border-radius: 10px;
     background-color: var(--white-color);
     color: var(--header-color);
-    font: inherit;
-
-    &::placeholder {
-      color: #75636d;
-    }
+    font-size: 1rem;
   }
 
   textarea {
     min-height: 12rem;
-    resize: vertical;
+    resize: none;
   }
 }

@@ -3,15 +3,3 @@
   font-weight: $weight;
   line-height: $lineHeight;
 }
-
-@mixin tablet {
-  @media (max-width: 1024px) {
-    @content;
-  }
-}
-
-@mixin phone {
-  @media (max-width: 640px) {
-    @content;
-  }
-}

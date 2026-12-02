@@ -4,13 +4,12 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid transparent;
+  border-bottom: 1px solid var(--background-color);
   background-color: var(--background-color);
-  transition: border-color 0.2s;
 
   // 離開首頁後顯示分隔線
   &.scrolled {
-    border-bottom-color: var(--border-color);
+    border-bottom: 1px solid var(--border-color);
   }
 
   .container {
@@ -21,8 +20,7 @@ header {
   }
 
   .brand {
-    font-family: "Outfit", sans-serif;
-    @include common.fontStyle(1.625rem, 600, 1.2);
+    @include common.fontStyle(1.625rem, 700, 1.2);
     color: var(--second-color);
   }
 
@@ -30,7 +28,7 @@ header {
     display: none;
   }
 
-  .menu {
+  .nav-menu {
     display: flex;
     gap: var(--menu-gap);
 
@@ -60,15 +58,16 @@ header {
 }
 
 // 手機改用選單按鈕，履歷按鈕保留在首頁
-@include common.phone {
+@media (max-width: 640px) {
   header {
     .download {
       display: none;
     }
 
     .menu-button {
-      display: grid;
-      place-items: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
       width: 2.75rem;
       height: 2.75rem;
       border: none;
@@ -79,14 +78,14 @@ header {
       cursor: pointer;
     }
 
-    .menu {
+    .nav-menu {
       display: none;
 
-      &.open {
+      &.responsive {
         position: absolute;
         top: 100%;
         left: 0;
-        right: 0;
+        width: 100%;
         display: grid;
         gap: 0;
         padding: 0.5rem var(--container-space) 1rem;

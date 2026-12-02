@@ -17,11 +17,9 @@
     height: 0.75rem;
     border-radius: 999px;
     background-color: var(--primary-light-color);
-    overflow: hidden;
   }
 
   .progress-bar {
-    width: var(--value);
     height: 100%;
     border-radius: inherit;
     background-color: var(--primary-color);

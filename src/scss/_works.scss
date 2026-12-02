@@ -11,7 +11,6 @@
     h3 {
       margin-block: 1.25rem 0.25rem;
       @include common.fontStyle(1.25rem, 700, 1.5);
-      transition: color 0.2s;
     }
 
     img {
@@ -20,7 +19,6 @@
       height: auto;
       border: 1px solid var(--border-color);
       border-radius: 10px;
-      transition: border-color 0.2s;
     }
 
     &:hover {
@@ -29,7 +27,7 @@
       }
 
       img {
-        border-color: var(--primary-color);
+        border: 1px solid var(--primary-color);
       }
     }
   }

@@ -1,5 +1,3 @@
-@use "./common";
-
 :root {
   --header-height: 4.5rem;
   --container-space: 2rem;
@@ -20,7 +18,7 @@
   --home-image-width: 25rem;
 
   // 平板
-  @include common.tablet {
+  @media (max-width: 1024px) {
     --page-space: 4.5rem;
     --title-space: 3rem;
     --menu-gap: 1.5rem;
@@ -32,7 +30,7 @@
   }
 
   // 手機
-  @include common.phone {
+  @media (max-width: 640px) {
     --header-height: 4rem;
     --container-space: 1.25rem;
     --page-space: 3.5rem;
