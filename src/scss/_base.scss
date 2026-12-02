@@ -56,7 +56,6 @@ a {
     text-align: center;
 
     h2 {
-      margin-bottom: 0.5rem;
       @include common.fontStyle(var(--title-font-size), 700, 1.4);
     }
   }
