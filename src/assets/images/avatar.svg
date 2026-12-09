@@ -1,28 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
-  <rect width="400" height="400" fill="#f3d3e2" />
+  <rect width="400" height="400" fill="#8f2459" />
+  <path d="M0 290L290 0h110v60L60 400H0z" fill="#b02a6c" />
   <!-- 後面的頭髮 -->
-  <path d="M104 182c0-66 40-108 96-108s96 42 96 108v48c0 24-12 38-30 38H134c-18 0-30-14-30-38z" fill="#2b1a26" />
-  <!-- 身體 -->
-  <path d="M52 400c4-70 52-104 148-104s144 34 148 104z" fill="#1c6f6c" />
-  <path d="M170 250h60v44c0 18-13 30-30 30s-30-12-30-30z" fill="#eeb99f" />
-  <path d="M150 300l50 46 50-46 16 8-66 66-66-66z" fill="#fff" />
+  <path d="M122 190c-8-70 24-116 82-116 56 0 86 44 76 116l-8 44-18 12H146l-18-14z" fill="#150c13" />
+  <!-- 外套與上衣 -->
+  <path d="M36 400c6-66 44-96 116-112h96c72 16 110 46 116 112z" fill="#221420" />
+  <path d="M156 284h88l22 116H134z" fill="#f7f1f4" />
+  <path d="M152 276l-36 18 8 106h48zM248 276l36 18-8 106h-48z" fill="#3a2435" />
+  <!-- 脖子 -->
+  <path d="M170 238h60v48c-6 16-18 24-30 24s-24-8-30-24z" fill="#e0a88c" />
+  <path d="M170 262c18 16 42 16 60 0v-16h-60z" fill="#c98d73" />
   <!-- 臉 -->
-  <path d="M130 164c0-38 28-60 70-60s70 22 70 60v36c0 44-30 74-70 74s-70-30-70-74z" fill="#f6cdb6" />
-  <!-- 瀏海 -->
-  <path d="M118 188c-4-62 28-98 82-98s86 36 82 98c-12-10-20-24-24-40-30 10-74 8-100-8-8 22-22 38-40 48z" fill="#2b1a26" />
-  <!-- 眼睛、眼鏡與嘴巴 -->
-  <g fill="#2b1a26">
-    <circle cx="168" cy="200" r="6" />
-    <circle cx="232" cy="200" r="6" />
+  <path d="M138 152h124l-1 52c-2 24-12 42-28 56l-18 14c-9 6-21 6-30 0l-18-14c-16-14-26-32-28-56z" fill="#f4c9b0" />
+  <path d="M262 152l-1 52c-2 24-12 42-28 56l-18 14c-4 3-9 4-15 4 26-20 40-60 40-126z" fill="#e9b69b" />
+  <!-- 眉毛 -->
+  <path d="M150 177l20-5 18 8-1 6-18-6-19 3zM250 177l-20-5-18 8 1 6 18-6 19 3z" fill="#150c13" />
+  <!-- 眼睛 -->
+  <path d="M156 203c8-9 20-9 28-1l-2 3c-8-4-16-4-24 0zM244 203c-8-9-20-9-28-1l2 3c8-4 16-4 24 0z" fill="#150c13" />
+  <circle cx="171" cy="204" r="5.5" fill="#150c13" />
+  <circle cx="229" cy="204" r="5.5" fill="#150c13" />
+  <!-- 細框眼鏡 -->
+  <g fill="#fff" fill-opacity="0.12" stroke="#150c13" stroke-width="3" stroke-linejoin="round">
+    <path d="M146 190h46l-3 22q-2 8-10 8h-20q-8 0-10-8z" />
+    <path d="M254 190h-46l3 22q2 8 10 8h20q8 0 10-8z" />
   </g>
-  <g fill="none" stroke="#2b1a26" stroke-width="5" stroke-linecap="round">
-    <circle cx="168" cy="200" r="23" />
-    <circle cx="232" cy="200" r="23" />
-    <path d="M191 197q9-6 18 0" />
-    <path d="M184 242q16 13 32 0" />
-  </g>
-  <g fill="#ee9fa9" opacity="0.6">
-    <circle cx="150" cy="232" r="9" />
-    <circle cx="250" cy="232" r="9" />
-  </g>
+  <path d="M192 195q8-4 16 0" fill="none" stroke="#150c13" stroke-width="3" />
+  <!-- 鼻子與嘴巴 -->
+  <path d="M201 212l5 20-9 2" fill="none" stroke="#c98d73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M184 249q18 7 34-6" fill="none" stroke="#8a4a3c" stroke-width="3.5" stroke-linecap="round" />
+  <!-- 前面的頭髮 -->
+  <path d="M120 214c-14-62-4-110 34-132 14-14 44-20 66-12 42 2 70 40 66 88-1 22-5 40-10 56l-12-4-4-36-20-26 4 26-28-32 2 28-32-30-8 34-18-18-10 34-14 22-4 6z" fill="#1d1119" />
+  <path d="M158 96c20-16 50-18 72-6-26-2-48 4-66 22zM236 98c18 10 30 28 32 48-8-16-20-28-36-36z" fill="#4a2d42" />
+  <!-- 掛在脖子上的耳機 -->
+  <path d="M138 318c-10-34 8-52 24-56M262 318c10-34-8-52-24-56" fill="none" stroke="#1c6f6c" stroke-width="11" stroke-linecap="round" />
+  <rect x="120" y="304" width="32" height="50" rx="13" fill="#2a9490" transform="rotate(-10 136 329)" />
+  <rect x="248" y="304" width="32" height="50" rx="13" fill="#2a9490" transform="rotate(10 264 329)" />
 </svg>
